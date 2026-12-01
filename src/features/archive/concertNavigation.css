@@ -1,0 +1,19 @@
+.concert-back { position:relative; display:inline-flex; align-items:center; gap:13px; color:#17294f; text-decoration:none; font-size:13px; font-weight:750; letter-spacing:.04em; padding:8px 0 9px; min-height:40px; pointer-events:auto; }
+.concert-back > span { width:36px; height:30px; display:grid; place-items:center; transition:transform .22s; }
+.concert-back svg { width:31px; height:22.14px; }
+.concert-back::after { content:''; position:absolute; left:49px; right:0; bottom:2px; height:2px; background:#e99db9; transform:scaleX(.18); transform-origin:left; transition:transform .25s; }
+.concert-back:hover::after { transform:scaleX(1); }
+.concert-back:hover > span { transform:translateX(-4px); }
+.concert-back:active { opacity:.6; }
+.concert-back:focus-visible { outline:2px solid #e879a0; outline-offset:5px; }
+.tour-wordmark { display:inline-flex; flex-direction:column; width:max-content; font-family:'Microsoft YaHei',sans-serif; font-weight:950; font-style:italic; line-height:1.08; letter-spacing:-.07em; color:#17294f; }
+.tour-wordmark > span { position:relative; isolation:isolate; }
+.tour-wordmark > span:first-child { transform:rotate(-3deg); }
+.tour-wordmark > span:last-child { margin-left:.55em; transform:rotate(-2deg); }
+.tour-wordmark > span:first-child::after { content:''; position:absolute; z-index:-1; inset:64% -.1em 2%; background:#ffdf64; transform:skewX(-18deg); border-radius:40% 20%; }
+.tour-wordmark > span:last-child::after { content:''; position:absolute; left:10%; right:-5%; bottom:-.12em; height:.09em; border-radius:50%; background:#f594b4; transform:rotate(-3deg); }
+@media(prefers-reduced-motion:reduce) { .concert-back span { transition:none; } }
+
+.tour-wordmark { font-synthesis:weight style; }
+
+.concert-back {font-size:16px;min-height:44px;}

@@ -1,0 +1,94 @@
+.archive-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-block: 12px; }
+.la-bookmark { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+
+.concert-space {
+  --la-scroll: 0;
+  position: relative; isolation: isolate; overflow: hidden; perspective: 950px;
+  margin: 20px 0 0; min-height: clamp(390px, 58vw, 690px);
+  display: grid; align-content: end; color: #fff7e6; background: #222025;
+}
+.concert-depth { position: absolute; inset: 0; transform-style: preserve-3d; z-index: -1; }
+.concert-image {
+  position: absolute; width: 100%; height: 100%; inset: 0; object-fit: cover;
+  object-position: center; background: #211b26;
+  translate: 0 calc(var(--la-scroll) * -4%) calc(var(--la-scroll) * 70px);
+}
+.concert-poster { object-fit: contain; object-position: center top; padding: 24px 10px 64px; background: var(--concert-color); }
+.concert-absent { display: grid; place-content: center; gap: 8px; text-align: center; background: var(--concert-color); }
+.concert-absent strong { font-size: clamp(20px, 4vw, 56px); }
+.concert-apron { position: absolute; inset: 60% -5% -48%; background: linear-gradient(0deg,#211922 30%,#241b2338 79%,transparent); transform: translateZ(72px) rotateX(11deg); }
+.concert-space figcaption { display: grid; gap: 9px; justify-items: start; padding: clamp(16px, 4vw, 52px); background: linear-gradient(0deg,#140f16f7,transparent); }
+.concert-space figcaption strong { font-weight: 900; font-size: clamp(28px, 5vw, 73px); line-height: 1.1; }
+@media (prefers-reduced-motion: reduce) { .concert-image { translate: none; } }
+
+.screen-space {
+  isolation: isolate; position: relative; perspective: 1100px; overflow: hidden; background: #e9cda1;
+  padding: clamp(24px, 5vw, 70px); display: grid; place-items: center;
+}
+.screen-beam { position: absolute; z-index: -1; inset: 0; background: linear-gradient(105deg,#fff6beac,#fff7d738); clip-path: polygon(0 45%,85% 2%,99% 100%); }
+.screen-frame {
+  display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(12px, 3vw, 42px); align-items: center;
+  background: #fff8e4; min-height: clamp(230px, 34vw, 470px); width: 100%; padding: clamp(13px, 3vw, 40px);
+  box-shadow: 0 18px 34px #39292535; border: 7px solid #36222e;
+}
+.screen-frame img { object-fit: contain; width: 100%; height: clamp(185px, 26vw, 360px); }
+.screen-frame > span { min-height: 180px; display: grid; place-items: center; background: #f5e3c6; }
+.screen-caption { display: grid; gap: 12px; justify-items: start; }
+.screen-caption strong { font-size: clamp(23px, 4.1vw, 65px); line-height: 1.13; }
+.la-screen .la-reel { --frame-width: min(65vw, 345px); padding-inline: calc((100% - var(--frame-width)) / 2); }
+.la-screen .la-film { flex-basis: var(--frame-width); min-height: clamp(165px, 26vw, 280px); padding-bottom: 68px; }
+.la-screen .la-film img { height: clamp(100px, 18vw, 210px); }
+@media (max-width: 660px) {
+  .screen-space { padding: 12px; }
+  .screen-frame { min-height: 0; padding: 10px; border-width: 4px; }
+  .screen-frame img { height: 150px; }
+  .screen-frame > span { min-height: 140px; }
+  .screen-caption { gap: 8px; }
+}
+
+.timeline-nav { position: sticky; z-index: 2; top: 65px; background: #fbf1d8f5; padding: 1px 12px; width: fit-content; border-bottom: 1px solid #cfac81; }
+.timeline-nav .la-filter { margin: 10px 0; }
+.timeline-nav [aria-current='step'] { color: #fff9ea; background: #a63b72; }
+.timeline-path { max-width: 960px; }
+.timeline-path li { min-height: clamp(225px, 36vw, 415px); align-items: center; perspective: 980px; }
+.timeline-path li::before { top: calc(50% - 6px); }
+.timeline-path .la-milestone { transform-origin: center; }
+@media (max-width: 760px) {
+  .timeline-nav { position: relative; top: 0; padding-inline: 0; }
+  .timeline-path li { min-height: 0; }
+  .timeline-path li::before { top: 15px; }
+}
+
+.la-schedule { --archive-paper: #fff4da; }
+.calendar-layout { display: grid; grid-template-columns: minmax(0, 1.26fr) minmax(0, 1fr); align-items: start; gap: clamp(16px, 4vw, 48px); }
+.calendar-panel { border: 1px solid #caac89; background: #fff8e7; padding: clamp(12px, 2.6vw, 30px); }
+.calendar-month { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin-bottom: 12px; }
+.calendar-month h2, .calendar-agenda h2 { font-size: clamp(20px, 3.4vw, 42px); margin: 0; }
+.calendar-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; text-align: center; }
+.calendar-week { font-weight: 700; padding: 5px 0; }
+.calendar-days button { background: #fffdf3; color: #222; border: 1px solid #e7d6b4; min-height: clamp(34px, 4.7vw, 66px); position: relative; }
+.calendar-days button[data-has-event] { border-bottom: 3px solid #cc4779; background: #ffe4ed; }
+.calendar-days button[aria-pressed='true'] { background: #304faa; color: #fff; }
+.calendar-days button[aria-current='date'] { box-shadow: inset 0 0 0 2px #320e24; }
+.calendar-agenda { padding: 16px 0; border-top: 5px solid #334dae; }
+.calendar-agenda ul { list-style: none; padding: 0; }
+.calendar-agenda li button { display: grid; width: 100%; text-align: left; gap: 5px; padding: 14px; border: 0; border-bottom: 1px solid #dfbf99; background: #fff9eb; }
+.calendar-agenda time { font-size: .85rem; color: #493957; }
+.calendar-agenda strong { font-size: 1.1rem; }
+@media (max-width: 760px) {
+  .calendar-layout { grid-template-columns: 1fr; }
+  .calendar-panel input { max-width: 100%; }
+}
+
+.la-profile { align-items: center; }
+.la-profile > p { flex: 1 1 170px; overflow-wrap: anywhere; }
+.profile-list { padding: 0; list-style: none; }
+.profile-list li { padding: 14px 0; border-bottom: 1px solid #ddcbad; display: flex; gap: 9px 16px; flex-wrap: wrap; align-items: center; overflow-wrap: anywhere; }
+.profile-list li a { flex: 1 1 180px; display: grid; gap: 3px; }
+.profile-list li p { flex-basis: 100%; margin: 0; white-space: pre-wrap; }
+.profile-settings { display: grid; justify-items: start; gap: 11px; padding: 12px 0; }
+.profile-settings h2 { margin: 0; }
+.profile-settings label { display: grid; gap: 4px; width: min(100%, 450px); }
+.profile-settings :is(input,textarea) { background: #fffdf7; border: 1px solid #ab8c72; padding: 8px; width: 100%; }
+.la-composer .la-pictures img { object-fit: contain; background: #f8ead8; }
+.la-post .la-pictures img { height: auto; object-fit: contain; background: #f8ead8; }

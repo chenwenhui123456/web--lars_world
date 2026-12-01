@@ -1,0 +1,597 @@
+{
+  "上海|2024-10-26": {
+    "city": "上海",
+    "date": "2024-10-26",
+    "scope": "city-level-date-unconfirmed",
+    "pageAspect": 1.2,
+    "spreads": [
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-10-26/007ZgaBFly1hv0x9447vjj32p81osb29.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\10.26上海\\007ZgaBFly1hv0x9447vjj32p81osb29.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-10-26/007ZgaBFly1hv0wos19g4j31st2p8qv5.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\10.26上海\\007ZgaBFly1hv0wos19g4j31st2p8qv5.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2024-10-26/007ZgaBFly1hv0wot8d7cj31st2p8kjl.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\10.26上海\\007ZgaBFly1hv0wot8d7cj31st2p8kjl.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-10-26/007ZgaBFly1hv0x5pt0q8j32p81orb29.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\10.26上海\\007ZgaBFly1hv0x5pt0q8j32p81orb29.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-10-26/007ZgaBFly1hv0x5qfv82j31st2p8npd.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\10.26上海\\007ZgaBFly1hv0x5qfv82j31st2p8npd.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2024-10-26/007ZgaBFly1hv0x92qmwgj31st2p81ky.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\10.26上海\\007ZgaBFly1hv0x92qmwgj31st2p81ky.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-10-26/008EUtv7gy1hv07spqyo8j32p81os7wi.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\10.26上海\\008EUtv7gy1hv07spqyo8j32p81os7wi.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-10-26/007ZgaBFly1hv0x94y3vyj31st2p87wi.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\10.26上海\\007ZgaBFly1hv0x94y3vyj31st2p87wi.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      "/assets/concerts/photobook/2024-10-26/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-0-1.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-1-0.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-1-1.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-2-0.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-2-1.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-3-0.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-3-1.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-4-0.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-4-1.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-5-0.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-5-1.webp",
+      "/assets/concerts/photobook/2024-10-26/spread-5-1.webp"
+    ],
+    "ticketImage": "/assets/concerts/photobook/2024-10-26/ticket.webp",
+    "firstSpread": "/assets/concerts/photobook/2024-10-26/first-spread.webp"
+  },
+  "北京|2024-11-16": {
+    "city": "北京",
+    "date": "2024-11-16",
+    "scope": "city-level-date-unconfirmed",
+    "pageAspect": 1.2,
+    "spreads": [
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-11-16/007ZgaBFly1hvp3z4wd35j32p81osu0x.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\11.16北京\\007ZgaBFly1hvp3z4wd35j32p81osu0x.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-11-16/007ZgaBFly1hvp41teysrj31st2p8e81.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\11.16北京\\007ZgaBFly1hvp41teysrj31st2p8e81.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2024-11-16/008EUtv7ly1hvoi2o6vh5j31st2p81kx.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\11.16北京\\008EUtv7ly1hvoi2o6vh5j31st2p81kx.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-11-16/008EUtv7ly1hvoi2xn12mj31st2p8e81.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\11.16北京\\008EUtv7ly1hvoi2xn12mj31st2p8e81.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2024-11-16/008EUtv7ly1hvoi3czr4ej31st2p8x6q.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\11.16北京\\008EUtv7ly1hvoi3czr4ej31st2p8x6q.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-11-16/007ZgaBFly1hvp3zagf7jj32p81os1kx.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\11.16北京\\007ZgaBFly1hvp3zagf7jj32p81os1kx.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-11-16/008EUtv7ly1hvoi20thvaj32p81os4qr.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\11.16北京\\008EUtv7ly1hvoi20thvaj32p81os4qr.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      "/assets/concerts/photobook/2024-11-16/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-0-1.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-1-0.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-1-1.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-2-0.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-2-1.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-3-0.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-3-1.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-4-0.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-4-1.webp",
+      "/assets/concerts/photobook/2024-11-16/spread-4-1.webp"
+    ],
+    "ticketImage": "/assets/concerts/photobook/2024-11-16/007ZgaBFly1hvp3z4wd35j32p81osu0x.webp",
+    "firstSpread": "/assets/concerts/photobook/2024-11-16/first-spread.webp"
+  },
+  "成都|2024-12-07": {
+    "city": "成都",
+    "date": "2024-12-07",
+    "scope": "city-level-date-unconfirmed",
+    "pageAspect": 1.2,
+    "spreads": [
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-07/007ZgaBFly1hwdfv5bmjfj32p81orhdu.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.07 成都\\007ZgaBFly1hwdfv5bmjfj32p81orhdu.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-07/007ZgaBFly1hwdfvapk2uj31st2p8b2a.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.07 成都\\007ZgaBFly1hwdfvapk2uj31st2p8b2a.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2024-12-07/007ZgaBFly1hwdfvd0co3j31st2p87wj.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.07 成都\\007ZgaBFly1hwdfvd0co3j31st2p87wj.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-07/007ZgaBFly1hwdfv69yzhj32p81os1ky.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.07 成都\\007ZgaBFly1hwdfv69yzhj32p81os1ky.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-07/007ZgaBFly1hwdg42qtgzj32p81osnpd.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.07 成都\\007ZgaBFly1hwdg42qtgzj32p81osnpd.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-07/008EUtv7gy1hwcrbnmor6j31st2p8000.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.07 成都\\008EUtv7gy1hwcrbnmor6j31st2p8000.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      "/assets/concerts/photobook/2024-12-07/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-0-1.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-1-0.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-1-1.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-2-0.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-2-1.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-3-0.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-3-1.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-4-0.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-4-1.webp",
+      "/assets/concerts/photobook/2024-12-07/spread-4-1.webp"
+    ],
+    "ticketImage": "/assets/concerts/photobook/2024-12-07/007ZgaBFly1hwdfv5bmjfj32p81orhdu.webp",
+    "firstSpread": "/assets/concerts/photobook/2024-12-07/first-spread.webp"
+  },
+  "南京|2024-12-21": {
+    "city": "南京",
+    "date": "2024-12-21",
+    "scope": "city-level-date-unconfirmed",
+    "pageAspect": 1.2,
+    "spreads": [
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-21/007ZgaBFly1hwtt9j1ejkj32p81orb2b.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.21南京\\007ZgaBFly1hwtt9j1ejkj32p81orb2b.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-21/007ZgaBFly1hwtsxafr6aj31st2p8kh8.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.21南京\\007ZgaBFly1hwtsxafr6aj31st2p8kh8.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2024-12-21/007ZgaBFly1hwtsxbq9ubj31st2p8npd.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.21南京\\007ZgaBFly1hwtsxbq9ubj31st2p8npd.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-21/007ZgaBFly1hwtt2wkg78j31st2p81ky.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.21南京\\007ZgaBFly1hwtt2wkg78j31st2p81ky.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2024-12-21/007ZgaBFly1hwtt31qx3tj31st2p87wi.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.21南京\\007ZgaBFly1hwtt31qx3tj31st2p87wi.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-21/008EUtv7ly1hwsxyxqp4rj32p81or1kx.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.21南京\\008EUtv7ly1hwsxyxqp4rj32p81or1kx.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-21/008EUtv7ly1hwsxyziftrj32p81osx6r.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.21南京\\008EUtv7ly1hwsxyziftrj32p81osx6r.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      "/assets/concerts/photobook/2024-12-21/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-0-1.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-1-0.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-1-1.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-2-0.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-2-1.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-3-0.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-3-1.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-4-0.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-4-1.webp",
+      "/assets/concerts/photobook/2024-12-21/spread-4-1.webp"
+    ],
+    "ticketImage": "/assets/concerts/photobook/2024-12-21/007ZgaBFly1hwtt9j1ejkj32p81orb2b.webp",
+    "firstSpread": "/assets/concerts/photobook/2024-12-21/first-spread.webp"
+  },
+  "厦门|2024-12-28": {
+    "city": "厦门",
+    "date": "2024-12-28",
+    "scope": "city-level-date-unconfirmed",
+    "pageAspect": 1.2,
+    "spreads": [
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-28/007ZgaBFly1hx1rjfaag7j318g0rsakv.webp",
+            "width": 1600,
+            "height": 1000,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.28 厦门\\007ZgaBFly1hx1rjfaag7j318g0rsakv.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-28/007ZgaBFly1hx1tskbf9mj31st2p8kjl.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.28 厦门\\007ZgaBFly1hx1tskbf9mj31st2p8kjl.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2024-12-28/008EUtv7gy1hx10qsdaitj31st2p8qv5.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.28 厦门\\008EUtv7gy1hx10qsdaitj31st2p8qv5.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-28/008EUtv7gy1hx10qthj29j31st2p81ky.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.28 厦门\\008EUtv7gy1hx10qthj29j31st2p81ky.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2024-12-28/008EUtv7gy1hx10r9jc2uj31st2p81ky.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.28 厦门\\008EUtv7gy1hx10r9jc2uj31st2p81ky.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-28/007ZgaBFly1hx1te9ws01j32p81oshdt.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.28 厦门\\007ZgaBFly1hx1te9ws01j32p81oshdt.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2024-12-28/007ZgaBFly1hx1ubtvl8xj32p81oshdt.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\12.28 厦门\\007ZgaBFly1hx1ubtvl8xj32p81oshdt.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      "/assets/concerts/photobook/2024-12-28/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-0-0.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-0-1.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-1-0.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-1-1.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-2-0.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-2-1.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-3-0.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-3-1.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-4-0.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-4-1.webp",
+      "/assets/concerts/photobook/2024-12-28/spread-4-1.webp"
+    ],
+    "ticketImage": "/assets/concerts/photobook/2024-12-28/007ZgaBFly1hx1rjfaag7j318g0rsakv.webp",
+    "firstSpread": "/assets/concerts/photobook/2024-12-28/first-spread.webp"
+  },
+  "澳门|2025-02-22": {
+    "city": "澳门",
+    "date": "2025-02-22",
+    "scope": "city-level-date-unconfirmed",
+    "pageAspect": 1.2,
+    "spreads": [
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2025-02-22/007ZgaBFgy1hyud7r2v74j32p81oskjm.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\2.22澳门\\007ZgaBFgy1hyud7r2v74j32p81oskjm.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2025-02-22/007ZgaBFgy1hyud7t1krej31st2p8npe.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\2.22澳门\\007ZgaBFgy1hyud7t1krej31st2p8npe.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2025-02-22/007ZgaBFgy1hyud7uepovj31st2p8qv5.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\2.22澳门\\007ZgaBFgy1hyud7uepovj31st2p8qv5.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "portraits",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2025-02-22/007ZgaBFgy1hyugib7rrzj31st2p8x6p.webp",
+            "width": 1600,
+            "height": 2400,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\2.22澳门\\007ZgaBFgy1hyugib7rrzj31st2p8x6p.jpg",
+            "scope": "city-level-date-unconfirmed"
+          },
+          {
+            "src": "/assets/concerts/photobook/2025-02-22/007ZgaBFgy1hyuk931vypj30tn18gk1x.webp",
+            "width": 1067,
+            "height": 1600,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\2.22澳门\\007ZgaBFgy1hyuk931vypj30tn18gk1x.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2025-02-22/007ZgaBFgy1hyud7tr0bvj32p81orkjl.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\2.22澳门\\007ZgaBFgy1hyud7tr0bvj32p81orkjl.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      },
+      {
+        "type": "landscape",
+        "photos": [
+          {
+            "src": "/assets/concerts/photobook/2025-02-22/007ZgaBFgy1hyugi9zvowj32p81os1ky.webp",
+            "width": 2400,
+            "height": 1500,
+            "original": "assets-reference\\photos\\除了快乐禁止入内\\_高清素材整理\\2.22澳门\\007ZgaBFgy1hyugi9zvowj32p81os1ky.jpg",
+            "scope": "city-level-date-unconfirmed"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      "/assets/concerts/photobook/2025-02-22/spread-0-0.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-0-0.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-0-1.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-1-0.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-1-1.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-2-0.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-2-1.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-3-0.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-3-1.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-4-0.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-4-1.webp",
+      "/assets/concerts/photobook/2025-02-22/spread-4-1.webp"
+    ],
+    "ticketImage": "/assets/concerts/photobook/2025-02-22/007ZgaBFgy1hyud7r2v74j32p81oskjm.webp",
+    "firstSpread": "/assets/concerts/photobook/2025-02-22/first-spread.webp"
+  }
+}

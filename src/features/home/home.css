@@ -1,0 +1,194 @@
+body:has(.home) { background: #fff4cb; }
+.home { overflow-x: clip; }
+.hero {
+  position: relative;
+  isolation: isolate;
+  height: 100svh;
+  min-height: 620px;
+  max-width: 1800px;
+  margin: 0 auto;
+  container-type: inline-size;
+  overflow: hidden;
+  --hero-blue: #0758f5;
+  --hero-orange: #fb5608;
+}
+#root:has(> .home) > .site-header { position: absolute; inset: 0 0 auto; }
+
+.hero-title {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  margin: 0;
+  color: var(--hero-orange);
+  font: 900 min(29cqw, 47vh)/.85 "Lars Display", "Arial Black", Impact, system-ui, sans-serif;
+  pointer-events: none;
+}
+.hero-title span {
+  position: absolute;
+  transform: skewX(-13deg) rotate(-12deg);
+  paint-order: stroke fill;
+  -webkit-text-stroke: .023em #fff4cb;
+}
+.hero-title span:nth-child(1) { left: 6%; top: 30%; }
+.hero-title span:nth-child(2) { left: 23%; top: 22.8%; }
+.hero-title span:nth-child(3) { left: 56%; top: 24.5%; }
+.hero-title span:nth-child(4) { left: 74%; top: 22%; font-size: 1.12em; }
+.hero-portrait {
+  position: absolute;
+  z-index: 2;
+  top: 7.5%;
+  left: 49%;
+  translate: -50% 0;
+  width: min(47cqw, 77svh);
+  height: auto;
+  max-width: none;
+  pointer-events: none;
+}
+.hero-orbit, .hero-decoration { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.hero-orbit { z-index: 0; fill: none; stroke: var(--hero-blue); stroke-width: 3.7; }
+.hero-decoration { z-index: 3; }
+.hero-script {
+  position: absolute;
+  z-index: 3;
+  left: 10%;
+  top: 15%;
+  display: grid;
+  margin: 0;
+  color: var(--hero-blue);
+  font: italic 500 clamp(32px, 4.1cqw, 69px)/.84 "Segoe Script", "Brush Script MT", cursive;
+  rotate: -21deg;
+}
+.hero-script span + span { margin-left: .98em; margin-top: .08em; }
+.hero-identity {
+  position: absolute;
+  z-index: 4;
+  left: 7%;
+  bottom: 17%;
+  rotate: -10deg;
+}
+.hero-identity::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 40% 20% 4% -12%;
+  background: #f884bd;
+  clip-path: polygon(16% 0, 100% 0, 94% 100%, 0 100%);
+}
+.hero-name {
+  position: relative;
+  isolation: isolate;
+  width: max-content;
+  margin: 0;
+  padding: 0 .35em .15em;
+  background: #fff4cb;
+  font-size: clamp(27px, 4.1cqw, 70px);
+  font-weight: 900;
+  line-height: 1.15;
+}
+.hero-name::before {
+  content: "";
+  z-index: -1;
+  position: absolute;
+  inset: 53% 5% 10%;
+  background: #ffe226;
+  clip-path: polygon(0 17%, 97% 0, 100% 23%, 98% 82%, 65% 91%, 48% 82%, 3% 100%);
+}
+.hero-romanized {
+  width: max-content;
+  margin: 0 0 0 1.2em;
+  padding: .52em .8em;
+  background: var(--hero-blue);
+  color: white;
+  font: italic 850 clamp(10px, 1.52cqw, 25px)/1 system-ui, sans-serif;
+}
+.hero-footer {
+  position: absolute;
+  z-index: 5;
+  bottom: clamp(15px, 2vh, 24px);
+  left: 50%;
+  translate: -50% 0;
+}
+.dock {
+  display: flex;
+  gap: clamp(14px, 3.5cqw, 58px);
+  align-items: flex-start;
+  padding: 12px clamp(22px, 4cqw, 68px) 14px;
+  border-radius: 100px;
+  border: 1px solid #d9bd803c;
+  background: #fff5d6;
+  box-shadow: 0 8px #c5a15355, 0 15px 34px #9a651a16;
+}
+.dock-link {
+  min-width: 56px;
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  text-decoration: none;
+  font-size: clamp(12px, 1.4cqw, 22px);
+  font-weight: 850;
+  text-align: center;
+  white-space: nowrap;
+  border-radius: 10px;
+}
+.dock-tile {
+  display: grid;
+  place-items: center;
+  width: clamp(45px, min(5.8cqw, 9.2svh), 96px);
+  aspect-ratio: 1;
+  border: 2px solid var(--ink);
+  border-radius: 26%;
+  box-shadow: 3px 4px var(--ink);
+  background: var(--tile);
+  rotate: var(--angle);
+}
+.dock-link:active .dock-tile { translate: 2px 2px; box-shadow: 1px 2px var(--ink); }
+.dock-tile svg { width: 53%; height: auto; }
+.dock-link--yellow { --tile: #ffdf39; --angle: -9deg; }
+.dock-link--pink { --tile: #ff9bc7; --angle: 6deg; }
+.dock-link--blue { --tile: #a4b4ff; --angle: -7deg; }
+.dock-link--orange { --tile: #ff8d49; --angle: 8deg; }
+
+@media (max-width: 760px) {
+  .hero-title { font-size: 30cqw; }
+  .hero-title span:nth-child(1) { left: 7%; top: 30%; }
+  .hero-title span:nth-child(2) { left: 24%; top: 28%; }
+  .hero-title span:nth-child(3) { left: 53%; top: 29%; }
+  .hero-title span:nth-child(4) { left: 74%; top: 28%; }
+  .hero-portrait { width: min(84cqw, 480px); top: 40%; }
+  .hero-script { top: 16%; }
+  .hero-decoration { opacity: .65; }
+  .hero-identity { bottom: 17%; }
+  .dock { gap: 8px; padding: 9px 12px 10px; }
+}
+
+
+.site-header .wordmark::before,
+.site-header .wordmark::after,
+.site-header .top-links a.active::before,
+.hero-name::before {
+  mask-image: linear-gradient(#000, #000);
+  mask-position: left;
+  mask-repeat: no-repeat;
+  mask-size: calc(100% - var(--brush-cut, 0%)) 100%;
+}
+
+
+.site-header .wordmark::after {
+  mask-size: calc(100% - var(--underline-cut, 0%)) 100%;
+}
+
+.dock-link:active .dock-tile {
+  scale: .94;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dock-tile { transition: scale 140ms cubic-bezier(.2,.8,.3,1.35), translate 110ms ease; }
+}
+
+.hero-script-layer { position:absolute; inset:0; z-index:3; pointer-events:none; }
+.hero-script-strokes { position:absolute; inset:0; width:100%; height:100%; }
+@media (max-width:760px) { .hero-script-strokes { opacity:.65; } }
+
+/* Compact home ending; standalone archive pages keep their own layouts. */
+.home .home-footer{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;padding:27px clamp(20px,6vw,96px) 30px;background:#fff4cb;color:#142a51;border-top:1px solid #142a5115}
+.home-footer-brand{font-size:19px;font-weight:900;letter-spacing:-.04em;text-decoration:none}.home-footer-brand span{color:#ed80ad;font-size:28px}.home .home-footer p{margin:0;font-size:12px;letter-spacing:.1em;opacity:.65}.home .home-footer nav{display:flex;gap:24px;margin-left:auto;font-size:12px}.home .home-footer nav a{text-decoration:none;border-bottom:1px solid #e59cb5;padding-bottom:4px}.home .home-footer nav a:hover{color:#b23f72}
+@media(max-width:600px){.home .home-footer{gap:10px 18px;padding-block:22px}.home .home-footer nav{width:100%;margin:4px 0 0;gap:22px}}

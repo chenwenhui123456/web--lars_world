@@ -1,0 +1,83 @@
+.concert-show-entry { background:#fff7ee; }
+.concert-show-entry > .concert-back { margin:15px 4vw 0; }
+.concert-admission { --ticket-ink:#14264e; color:var(--ticket-ink); background:radial-gradient(ellipse at 60% 66%,#f7e4d2,transparent 63%),#fff7ee; min-height:calc(100svh - 124px); padding:0 5vw 30px; overflow:clip; }
+.admission-heading { position:relative; display:flex; align-items:center; justify-content:center; text-align:center; }
+.admission-eyebrow { font-size:11px; letter-spacing:.6em; }
+.admission-heading h1 { position:relative; margin:9px 0 0; padding-bottom:12px; font-family:'Microsoft YaHei',sans-serif; font-size:clamp(42px,5.2vw,78px); font-weight:950; font-style:italic; letter-spacing:-.055em; line-height:1.25; }
+.admission-heading h1::after { content:''; position:absolute; bottom:0; left:18%; right:15%; height:6px; border-radius:50%; background:#ef95b5; transform:rotate(-3deg); }
+.admission-heading > button { position:absolute; right:0; top:20px; border:0; border-bottom:1px solid #19335950; padding:9px 0; background:none; color:inherit; font-size:12px; cursor:pointer; }
+.admission-stage { perspective:1600px; padding:clamp(24px,4.2vh,55px) 0 27px; }
+.admission-ticket { --tear:0; --peel-y:1; position:relative; display:grid; grid-template-columns:5fr 1fr; width:min(100%,1510px); aspect-ratio:3.25; margin:auto; transform:rotateZ(-.9deg) rotateX(3deg); transform-style:preserve-3d; filter:drop-shadow(0 4px 0 #cfad8d) drop-shadow(0 17px 17px #76513b40); user-select:none; }
+.admission-main,.admission-stub { position:relative; min-width:0; background-image:url('/assets/concerts/paper-grain.svg'),linear-gradient(125deg,#fff9ee,#faecd8); background-blend-mode:multiply,normal; border:1px solid #e6cdb0; box-shadow:inset 0 0 0 2px #fffaf099; }
+.admission-main { display:grid; grid-template-columns:1.05fr 1.36fr 1fr; align-items:center; padding:26px 28px 30px; gap:10px; border-radius:17px 5px 5px 17px; mask-image:url('/assets/concerts/paper-edge.svg'),radial-gradient(circle at 0 50%,transparent 0 20px,#000 21px),radial-gradient(circle at 100% 0,transparent 0 12px,#000 13px),radial-gradient(circle at 100% 100%,transparent 0 12px,#000 13px); mask-composite:intersect; clip-path:polygon(1% .5%,8% 0,15% .5%,22% 0,30% .5%,40% 0,51% .5%,65% 0,77% .4%,90% 0,100% .5%,100% 99.5%,88% 100%,75% 99.5%,62% 100%,50% 99.4%,36% 100%,22% 99.5%,10% 100%,1% 99.5%,0 97%,0 3%); }
+.admission-main::after { content:''; position:absolute; bottom:9px; left:4%; right:1%; height:18px; background:linear-gradient(165deg,transparent 2%,#ffdb64 4% 52%,transparent 54%),linear-gradient(171deg,transparent 68%,#f6adc4 70% 89%,transparent 91%); opacity:.75; clip-path:polygon(0 30%,30% 75%,60% 35%,95% 0,100% 60%,70% 100%,25% 90%); pointer-events:none; }
+.admission-brand { position:relative; z-index:1; display:grid; gap:28px; align-content:center; padding:0 2px 0 16px; }
+.admission-brand small { position:absolute; top:-25px; font-size:10px; letter-spacing:.18em; white-space:nowrap; }
+.admission-brand > .tour-wordmark { font-size:clamp(29px,3.55vw,58px); }
+.admission-brand .tour-wordmark > span { font-size:inherit; }
+.admission-brand > span:last-child:not(.tour-wordmark) { font-size:clamp(9px,1vw,15px); font-weight:700; letter-spacing:.08em; white-space:nowrap; }
+.admission-art { position:relative; align-self:stretch; min-height:0; margin:-6px -9px 2px -18px; overflow:hidden; mask-image:linear-gradient(90deg,transparent,#000 13% 96%,transparent); }
+.admission-art img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 27%; }
+.admission-info { display:grid; align-content:center; gap:17px; border-left:1px solid #aea08f65; padding-left:22px; }
+.admission-info small { font-size:10px; letter-spacing:.12em; }
+.admission-info h2 { margin:0; font-size:clamp(27px,3.65vw,57px); line-height:1.15; white-space:nowrap; }
+.admission-info time { font-size:clamp(17px,2.15vw,33px); letter-spacing:.035em; font-weight:600; white-space:nowrap; }
+.admission-info p { font-size:clamp(10px,1vw,15px); margin:0; line-height:1.6; font-weight:650; }
+.admission-stub { --paper: url('/assets/concerts/paper-grain.svg'),linear-gradient(135deg,#ffe3e8,#f4c5d4); display:grid; align-content:center; justify-items:center; text-align:center; gap:24px; padding:10px; background-image:var(--paper); border-radius:5px 17px 17px 5px; mask-image:url('/assets/concerts/paper-edge.svg'),radial-gradient(circle at 100% 50%,transparent 0 20px,#000 21px),radial-gradient(circle at 0 0,transparent 0 12px,#000 13px),radial-gradient(circle at 0 100%,transparent 0 12px,#000 13px); mask-composite:intersect; transform-origin:left center; transform:translate3d(calc(var(--tear) * 110px),calc(var(--tear) * 7px),calc(var(--tear) * 22px)) rotateY(calc(var(--tear) * -15deg)) rotateZ(calc(var(--tear) * 7deg)); touch-action:none; cursor:grab; }
+.admission-stub > * { pointer-events:none; }
+.admission-stub:active { cursor:grabbing; }
+.admission-stub strong { font-size:clamp(17px,2.5vw,38px); font-style:italic; line-height:1.08; }
+.admission-stub > span { font-size:clamp(9px,1vw,15px); letter-spacing:.16em; }
+.admission-smile { display:none; }
+.admission-bars { width:78%; height:clamp(16px,3vw,42px); display:block; background:repeating-linear-gradient(90deg,#253253 0 1px,transparent 1px 3px,#253253 3px 5px,transparent 5px 6px); }
+.admission-seam { position:absolute; z-index:3; top:0; bottom:0; left:calc(100% * 5 / 6); width:32px; transform:translateX(-50%); border:0; background:transparent; cursor:grab; touch-action:none; }
+.admission-seam::before { content:''; position:absolute; left:calc(50% - 2px); top:13px; bottom:13px; width:4px; background:radial-gradient(circle,#ba946d 0 2px,transparent 2.5px) center / 4px 12px repeat-y; opacity:calc(1 - var(--tear) * .6); }
+.admission-seam::after { content:''; position:absolute; left:50%; top:12px; bottom:12px; width:5px; background:repeating-linear-gradient(135deg,#f3e1c7 0 4px,#b89574 4px 5px); clip-path:inset(0 0 calc((1 - var(--tear)) * 100%) 0); }
+.admission-seam:focus-visible { outline:2px solid #ce789e; outline-offset:6px; }
+.admission-controls { text-align:center; margin:10px auto 0; }
+.admission-controls > p { display:inline-block; font-size:clamp(13px,1.4vw,21px); font-weight:750; margin:0; padding:6px 18px; background:linear-gradient(177deg,transparent 79%,#ffe591 80% 89%,transparent 90%); }
+.admission-returning { display:flex; justify-content:center; gap:23px; margin-top:17px; }
+.admission-returning button { background:none; color:inherit; border:0; border-bottom:1px solid #d3a5b8; font:inherit; font-size:11px; padding:3px; cursor:pointer; }
+.admission-overlay,.admission-flight { position:fixed; z-index:1000; inset:0 auto auto 0; opacity:0; visibility:hidden; pointer-events:none; }
+.admission-overlay { overflow:hidden; background:#fff7ed; }
+.admission-overlay img { width:100%; height:100%; object-fit:cover; }
+.admission-flight { transform:none; box-shadow:0 4px 9px #76513b33; }
+.admission-arrival { inset:0; animation:admission-arrive .55s ease-out both; }
+@keyframes admission-arrive { from { opacity:1; visibility:visible; } to { opacity:0; visibility:hidden; } }
+.admission-wallet { width:min(460px,calc(100% - 32px)); padding:28px; border:1px solid #d2b8aa; border-radius:10px; background:#fff7ed; color:#14264e; }
+.admission-wallet::backdrop { background:#17294f4d; }
+.admission-wallet h2 { margin-top:0; }
+.admission-wallet ul { list-style:none; padding:0; max-height:55vh; overflow:auto; }
+.admission-wallet li { border-bottom:1px solid #17294f18; padding:15px 0; }
+.admission-wallet a { color:inherit; text-decoration:none; }
+.admission-wallet small { display:block; font-size:10px; opacity:.6; margin-top:5px; }
+.admission-button { padding:8px 15px; color:inherit; border:1px solid #14264e22; background:#fff6ed; cursor:pointer; }
+.admission-picker { display:none; }
+@media(max-width:720px) {
+ .concert-admission { padding-inline:4vw; min-height:calc(100svh - 125px); }
+ .admission-heading { padding-top:12px; }
+ .admission-heading h1 { font-size:42px; }
+ .admission-heading > button { top:5px; right:0; font-size:10px; }
+ .admission-eyebrow { font-size:9px; }
+ .admission-stage { padding:50px 0 30px; }
+ .admission-ticket { aspect-ratio:2.25; grid-template-columns:4.5fr 1fr; }
+ .admission-main { grid-template-columns:1fr 1.2fr; grid-template-rows:42px 1fr; padding:13px 10px 22px; gap:8px; mask-image:url('/assets/concerts/paper-edge.svg'),radial-gradient(circle at 0 50%,transparent 0 11px,#000 12px); }
+ .admission-brand { grid-column:1 / -1; display:flex; align-items:center; justify-content:space-between; padding:0 3px; gap:8px; }
+ .admission-brand small { position:static; font-size:6px; letter-spacing:.03em; }
+ .admission-brand > .tour-wordmark { font-size:20px; }
+ .admission-brand > span:last-child:not(.tour-wordmark) { display:none; }
+ .admission-art { margin:0; min-height:95px; }
+ .admission-info { gap:9px; padding-left:9px; }
+ .admission-info small { display:none; }
+ .admission-info h2 { font-size:23px; }
+ .admission-info time { font-size:12px; }
+ .admission-info p { font-size:8px; }
+ .admission-stub { gap:17px; padding:5px; mask-image:url('/assets/concerts/paper-edge.svg'),radial-gradient(circle at 100% 50%,transparent 0 11px,#000 12px); }
+ .admission-stub strong { font-size:15px; }
+ .admission-stub > span { font-size:8px; }
+ .admission-seam { left:calc(100% * 4.5 / 5.5); }
+ .admission-controls > p { font-size:13px; padding-inline:0; }
+}
+@media(prefers-reduced-motion:reduce) { .admission-arrival { animation:none; } }
+
+.admission-heading h1 { font-synthesis:weight style; }

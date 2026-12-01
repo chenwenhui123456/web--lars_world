@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-11-15",
+  "verificationDefinition": "Official program page plus official episode metadata naming artist",
+  "items": [
+    {
+      "id": "variety-012",
+      "title": "名侦探学院第六季",
+      "verification": "official_appearance_confirmed",
+      "officialWatchUrl": "https://www.mgtv.com/h/503513.html",
+      "appearanceEvidenceUrl": "https://w.mgtv.com/b/503513/18007722.html",
+      "evidenceNote": "芒果TV该季节目单集关键词列有黄子弘凡；具体出演期数尚未逐期核实",
+      "role": null,
+      "episodesNote": null,
+      "poster": null,
+      "posterStatus": "not_collected",
+      "year": 2022
+    },
+    {
+      "id": "variety-031",
+      "title": "名侦探学院第七季",
+      "verification": "official_appearance_confirmed",
+      "officialWatchUrl": "https://www.mgtv.com/h/601878",
+      "appearanceEvidenceUrl": "https://w.mgtv.com/b/601878/20135017.html",
+      "evidenceNote": "芒果TV该季单集关键词列有黄子弘凡；具体出演期数尚未逐期核实",
+      "role": null,
+      "episodesNote": null,
+      "poster": null,
+      "posterStatus": "not_collected",
+      "year": 2023
+    },
+    {
+      "id": "variety-018",
+      "title": "密室大逃脱第五季大神版",
+      "verification": "official_appearance_confirmed",
+      "officialWatchUrl": "https://www.mgtv.com/h/551774.html",
+      "appearanceEvidenceUrl": "https://w.mgtv.com/b/551774/19387880.html",
+      "evidenceNote": "芒果TV会员Plus版第6期标题明确提及黄子弘凡；不可据此推断全季常驻",
+      "role": null,
+      "episodesNote": null,
+      "poster": null,
+      "posterStatus": "not_collected",
+      "year": 2023
+    },
+    {
+      "id": "variety-021",
+      "title": "森林进化论第一季",
+      "verification": "official_appearance_confirmed",
+      "officialWatchUrl": "https://www.mgtv.com/h/559304.html",
+      "appearanceEvidenceUrl": "https://w.mgtv.com/b/559304/19346237.html",
+      "evidenceNote": "芒果TV第一季第1期官方关键词列有黄子弘凡；具体出演期数尚未逐期核实",
+      "role": null,
+      "episodesNote": null,
+      "poster": null,
+      "posterStatus": "not_collected",
+      "year": 2023
+    }
+  ]
+}
