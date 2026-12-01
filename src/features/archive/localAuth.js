@@ -5,19 +5,22 @@ export function session(){try{const id=JSON.parse(localStorage.getItem(sessionKe
 export function authEvent(){window.dispatchEvent(new Event('lars-auth-change'));window.dispatchEvent(new Event('lars-profile-change'))}
 const hex=bytes=>Array.from(new Uint8Array(bytes),x=>x.toString(16).padStart(2,'0')).join('')
 async function derive(password,salt){const material=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveBits']);return hex(await crypto.subtle.deriveBits({name:'PBKDF2',salt:new TextEncoder().encode(salt),iterations:120000,hash:'SHA-256'},material,256))}
-export async function register({username,email,name,password,confirm}){
- username=username.trim().toLowerCase();email=email.trim().toLowerCase();name=name.trim()
- if(!/^[a-z0-9_]{3,24}$/.test(username))throw Error('用户名需为3–24位英文、数字或下划线。')
- if(!name||!/^\S+@\S+\.\S+$/.test(email))throw Error('请填写昵称和有效邮箱（仅作本地标识，不发送邮件）。')
+const loginKey = value => value.trim().normalize('NFKC').toLowerCase()
+
+export async function register({email,name,password,confirm}){
+ name=name.trim();email=email.trim().toLowerCase()
+ const username=loginKey(name)
+ if(!name||name.length>24||username.includes('@'))throw Error('请输入 1–24 个字符的昵称，昵称不能包含 @。')
+ if(!/^\S+@\S+\.\S+$/.test(email))throw Error('请填写有效邮箱（仅作本地标识，不发送邮件）。')
  if(password.length<8||password!==confirm)throw Error('密码至少8位，且两次输入必须一致。')
- const list=accounts();if(list.some(u=>u.username===username||u.email===email))throw Error('用户名或邮箱已存在。')
+ const list=accounts();if(list.some(u=>u.username===username||u.email===email))throw Error('昵称或邮箱已存在。')
  const salt=hex(crypto.getRandomValues(new Uint8Array(16)))
  const user={id:crypto.randomUUID(),username,email,name,createdAt:new Date().toISOString(),salt,hash:await derive(password,salt),demo:true}
  // Recheck after asynchronous hashing to avoid concurrent duplicate registration.
- const latest=accounts();if(latest.some(u=>u.username===username||u.email===email))throw Error('用户名或邮箱已存在。')
+ const latest=accounts();if(latest.some(u=>u.username===username||u.email===email))throw Error('昵称或邮箱已存在。')
  localStorage.setItem(usersKey,JSON.stringify([...latest,user]));localStorage.setItem(sessionKey,JSON.stringify(user.id));authEvent();return user
 }
-export async function login(identity,password){const user=accounts().find(u=>[u.username,u.email].includes(identity.trim().toLowerCase()));if(!user||await derive(password,user.salt)!==user.hash)throw Error('账号或密码不正确。');localStorage.setItem(sessionKey,JSON.stringify(user.id));authEvent();return user}
+export async function login(identity,password){const value=identity.trim().toLowerCase();const user=accounts().find(u=>u.username===loginKey(value)||u.email===value);if(!user||await derive(password,user.salt)!==user.hash)throw Error('账号或密码不正确。');localStorage.setItem(sessionKey,JSON.stringify(user.id));authEvent();return user}
 export function logout(){localStorage.removeItem(sessionKey);authEvent()}
 export function requireLogin(){if(session())return true;window.dispatchEvent(new CustomEvent('lars-login-required',{detail:location.pathname+location.search}));return false}
 export function profileKey(){return session()?'lars-world:profile:'+session().id:'lars-world:local-profile:v1'}
